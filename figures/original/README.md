@@ -1,0 +1,1 @@
+These figures are user-provided prior research materials. They were not regenerated from the current scripts. Prefer figures generated from CSV by `scripts/06_publication_figures.py` for final paper submission. The previous AI-redrawn forecast plot has deliberately not been presented as a computational scientific chart.

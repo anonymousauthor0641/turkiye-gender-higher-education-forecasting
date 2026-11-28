@@ -1,0 +1,13 @@
+model,year,gender_gap_pp,provenance
+ARIMA,2026,0.4314,prior manuscript analysis; NOT independently reproduced
+ARIMA,2027,0.4004,prior manuscript analysis; NOT independently reproduced
+ARIMA,2028,0.3023,prior manuscript analysis; NOT independently reproduced
+Prophet,2026,0.2558,prior manuscript analysis; NOT independently reproduced
+Prophet,2027,0.024,prior manuscript analysis; NOT independently reproduced
+Prophet,2028,-0.2078,prior manuscript analysis; NOT independently reproduced
+Naive,2026,0.5,prior manuscript analysis; NOT independently reproduced
+Naive,2027,0.5,prior manuscript analysis; NOT independently reproduced
+Naive,2028,0.5,prior manuscript analysis; NOT independently reproduced
+Linear Drift,2026,0.3824,prior manuscript analysis; NOT independently reproduced
+Linear Drift,2027,0.2647,prior manuscript analysis; NOT independently reproduced
+Linear Drift,2028,0.1471,prior manuscript analysis; NOT independently reproduced

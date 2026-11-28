@@ -1,0 +1,7 @@
+gender,model,N,MAE,RMSE,sMAPE_percent,provenance
+female,ARIMA,21,0.3891,0.4592,2.5194,prior manuscript analysis; NOT independently reproduced
+female,Prophet,21,0.389,0.4451,2.5297,prior manuscript analysis; NOT independently reproduced
+female,Naive,21,1.2048,1.3365,8.4578,prior manuscript analysis; NOT independently reproduced
+male,ARIMA,21,0.5993,0.7106,3.5878,prior manuscript analysis; NOT independently reproduced
+male,Prophet,21,0.5031,0.5969,3.0824,prior manuscript analysis; NOT independently reproduced
+male,Naive,21,0.8238,0.9514,5.2611,prior manuscript analysis; NOT independently reproduced

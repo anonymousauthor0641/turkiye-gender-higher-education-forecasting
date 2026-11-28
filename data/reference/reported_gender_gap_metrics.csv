@@ -1,0 +1,5 @@
+model,MAE,RMSE,N,provenance
+Linear Drift,0.242,0.2712,21,prior manuscript analysis; NOT independently reproduced
+ARIMA,0.2504,0.3092,21,prior manuscript analysis; NOT independently reproduced
+Prophet,0.3028,0.4032,21,prior manuscript analysis; NOT independently reproduced
+Naive,0.381,0.4152,21,prior manuscript analysis; NOT independently reproduced

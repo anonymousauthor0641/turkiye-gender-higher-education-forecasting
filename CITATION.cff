@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the TurkStat data source when using this repository."
+title: "Gender-Specific Higher Education Attainment Forecasting in Türkiye"
+type: software
+version: 0.1.0
+# Authors, repository-code URL and manuscript DOI to be completed before publication.
